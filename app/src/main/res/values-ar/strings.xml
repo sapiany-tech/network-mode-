@@ -1,0 +1,152 @@
+<resources>
+    <string name="app_name">Network Mode</string>
+    <string name="app_tagline">أداة يدوية لإعداد نمط الشبكة ومعلومات الجهاز</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_guide">شرح 4G</string>
+    <string name="nav_device">الجهاز</string>
+    <string name="nav_about">من نحن</string>
+
+    <!-- Home Tab -->
+    <string name="home_subtitle">أداة يدوية آمنة للتحكم بنمط الشبكة</string>
+    <string name="home_live_network_title">حالة الشبكة الحالية</string>
+    <string name="home_refresh_cd">تحديث معلومات الشبكة</string>
+    <string name="home_label_network_type">نوع الشبكة</string>
+    <string name="home_label_operator">المشغل / الشريحة</string>
+    <string name="home_label_connection">حالة الاتصال</string>
+    <string name="home_status_connected">متصل</string>
+    <string name="home_status_wifi">متصل عبر Wi-Fi</string>
+    <string name="home_status_airplane">وضع الطيران</string>
+    <string name="home_status_disconnected">غير متصل</string>
+    <string name="home_unknown">غير متاح</string>
+    <string name="home_open_mode_btn">فتح إعدادات نمط الشبكة (Network Mode)</string>
+    <string name="home_open_mode_sub">يفتح قائمة اختبار الشبكة الخاصة بالهاتف</string>
+    <string name="home_open_dialer_btn">فتح لوحة الاتصال (البديل)</string>
+    <string name="home_open_dialer_sub">طريقة بديلة مباشرة عبر تطبيق الهاتف</string>
+    <string name="home_airplane_btn">وضع الطيران</string>
+    <string name="home_mobile_settings_btn">إعدادات الشبكة</string>
+    <string name="home_perm_title">عرض تفاصيل الشريحة و4G كاملة</string>
+    <string name="home_perm_desc">امنح صلاحية حالة الهاتف لعرض جيل الشبكة الفعلي ومعلومات الشريحتين.</string>
+    <string name="home_perm_btn">سماح</string>
+    <string name="home_msg_opened_testing">تم فتح إعدادات نمط الشبكة بنجاح</string>
+    <string name="home_msg_fallback_settings">القائمة المباشرة غير متاحة بهذا الجهاز، تم فتح إعدادات الشبكة الرسمية.</string>
+    <string name="home_msg_dialer_opened">تم فتح لوحة الاتصال بنجاح</string>
+    <string name="home_msg_cannot_open">تعذّر فتح الإعدادات على هذا الجهاز</string>
+    <string name="home_manual_badge">يدوي وآمن</string>
+    <string name="home_quick_actions">اختصارات سريعة</string>
+
+    <!-- Guide Tab -->
+    <string name="guide_title">شرح تفعيل 4G (YOU &amp; SabaFon)</string>
+    <string name="guide_subtitle">خطوات مبسّطة بالصور التوضيحية</string>
+    <string name="guide_progress_label">تم إنجاز %1$d من %2$d خطوات</string>
+    <string name="guide_reset_btn">إعادة</string>
+    <string name="guide_step_badge">الخطوة %1$d</string>
+    <string name="guide_step1_title">تعبئة الرصيد وتحديث الإشارة</string>
+    <string name="guide_step1_desc">تأكد من تعبئة الرصيد وتفعيل باقة 4G لشريحة YOU أو SabaFon، ثم شغّل وضع الطيران لبضع ثوانٍ ثم ألغِه.</string>
+    <string name="guide_step2_title">فتح إعدادات نمط الشبكة</string>
+    <string name="guide_step2_desc">اضغط على الزر أدناه للانتقال مباشرةً إلى قائمة اختيار نمط الشبكة.</string>
+    <string name="guide_step2_btn">فتح الإعدادات الآن</string>
+    <string name="guide_step3_title">اختيار LTE/WCDMA</string>
+    <string name="guide_step3_desc">اضغط على القائمة المنسدلة واختر LTE/WCDMA كما هو موضّح بالسهم والإطار في الصورة أدناه.</string>
+    <string name="guide_step4_title">تشغيل وضع الطيران وإلغاؤه</string>
+    <string name="guide_step4_desc">شغّل وضع الطيران لمدة 10 ثوانٍ ثم ألغِ تشغيله لتحديث اتصال الشريحة بالبرج.</string>
+    <string name="guide_step5_title">إعادة اختيار GSM/WCDMA/LTE</string>
+    <string name="guide_step5_desc">ارجع إلى نفس القائمة المنسدلة واختر GSM/WCDMA/LTE كما هو موضّح في الصورة ليعمل الإنترنت والمكالمات معاً.</string>
+    <string name="guide_open_airplane_btn">فتح وضع الطيران</string>
+    <string name="guide_note_title">تنبيه هام</string>
+    <string name="guide_note_desc">إذا لم ينجح التفعيل، انتظر 10 دقائق ثم أعد تشغيل الهاتف وأعد المحاولة.</string>
+    <string name="guide_tap_zoom">اضغط على الصورة للتكبير</string>
+    <string name="guide_close">إغلاق</string>
+
+    <!-- Device Info Tab -->
+    <string name="device_title">معلومات الجهاز</string>
+    <string name="device_subtitle">البيانات الفعلية المتاحة من الجهاز</string>
+    <string name="device_refresh_cd">تحديث بيانات الجهاز</string>
+    <string name="device_copy_cd">نسخ الملخص</string>
+    <string name="device_copied_msg">تم نسخ ملخص الجهاز</string>
+    <string name="device_sec_identity">هوية الجهاز</string>
+    <string name="device_sec_android">النظام والواجهة</string>
+    <string name="device_sec_cpu">المعالج والمعمارية</string>
+    <string name="device_sec_memory">الذاكرة العشوائية (RAM)</string>
+    <string name="device_sec_storage">التخزين الداخلي</string>
+    <string name="device_sec_display">الشاشة</string>
+    <string name="device_sec_battery">البطارية</string>
+    <string name="device_sec_network">الشبكة وشرائح SIM</string>
+    <string name="device_sec_kernel">النواة وبناء النظام</string>
+
+    <string name="dev_manufacturer">الشركة المصنعة</string>
+    <string name="dev_brand">العلامة التجارية</string>
+    <string name="dev_device">اسم الجهاز</string>
+    <string name="dev_model">الموديل</string>
+    <string name="dev_android_ver">إصدار Android</string>
+    <string name="dev_api_level">مستوى API</string>
+    <string name="dev_ui_ver">إصدار الواجهة</string>
+    <string name="dev_build_num">رقم البناء (Build)</string>
+    <string name="dev_security_patch">تحديث الأمان</string>
+    <string name="dev_soc">الشريحة / المعالج</string>
+    <string name="dev_hardware">العتاد (Hardware)</string>
+    <string name="dev_board">اللوحة (Board)</string>
+    <string name="dev_abi">المعمارية</string>
+    <string name="dev_cores">عدد الأنوية</string>
+    <string name="dev_freq_range">نطاق التردد</string>
+    <string name="dev_freq_restricted">مقيّد من النظام</string>
+    <string name="dev_total">الإجمالي</string>
+    <string name="dev_available">المتاح</string>
+    <string name="dev_used">المستخدم</string>
+    <string name="dev_resolution">الدقة</string>
+    <string name="dev_density">الكثافة</string>
+    <string name="dev_refresh_rate">معدل التحديث</string>
+    <string name="dev_bat_level">النسبة</string>
+    <string name="dev_bat_status">الحالة</string>
+    <string name="dev_bat_health">الصحة</string>
+    <string name="dev_bat_temp">درجة الحرارة</string>
+    <string name="dev_bat_voltage">الجهد</string>
+    <string name="dev_bat_tech">التقنية</string>
+    <string name="dev_bat_source">مصدر الطاقة</string>
+    <string name="dev_net_active">الاتصال النشط</string>
+    <string name="dev_net_type">جيل الشبكة</string>
+    <string name="dev_net_operator">المشغل</string>
+    <string name="dev_net_roaming">التجوال</string>
+    <string name="dev_net_sims">الشرائح النشطة</string>
+    <string name="dev_net_sim_slot">شريحة %1$d</string>
+    <string name="dev_net_yes">نعم</string>
+    <string name="dev_net_no">لا</string>
+    <string name="dev_kernel_ver">إصدار Kernel</string>
+    <string name="dev_kernel_arch">معمارية النظام</string>
+    <string name="dev_build_date">تاريخ بناء النظام</string>
+    <string name="dev_bootloader">البوتلودر</string>
+
+    <!-- Battery states -->
+    <string name="bat_charging">جاري الشحن</string>
+    <string name="bat_discharging">تفريغ</string>
+    <string name="bat_full">ممتلئة</string>
+    <string name="bat_not_charging">لا يشحن</string>
+    <string name="bat_good">جيدة</string>
+    <string name="bat_overheat">سخونة زائدة</string>
+    <string name="bat_dead">تالفة</string>
+    <string name="bat_over_voltage">جهد زائد</string>
+    <string name="bat_cold">باردة</string>
+    <string name="bat_ac">شاحن كهربائي</string>
+    <string name="bat_usb">USB</string>
+    <string name="bat_wireless">لاسلكي</string>
+    <string name="bat_battery">البطارية</string>
+
+    <!-- About Tab -->
+    <string name="about_title">من نحن</string>
+    <string name="about_app_version">الإصدار %1$s</string>
+    <string name="about_dev_role">المطوّر</string>
+    <string name="about_dev_name_ar">عبدالمجيد الصبياني</string>
+    <string name="about_dev_name_en">Abdulmajeed Al-Sabyani</string>
+    <string name="about_dev_credit">Developed by Abdulmajeed Al-Sabyani</string>
+    <string name="about_location_label">الموقع</string>
+    <string name="about_location_value">المعرص – الشارع العام – أمام صيدلية دواكم المركزية</string>
+    <string name="about_facebook_btn">تواصل معنا عبر فيسبوك</string>
+    <string name="about_lang_label">لغة التطبيق</string>
+    <string name="about_lang_system">تلقائي</string>
+    <string name="about_lang_ar">العربية</string>
+    <string name="about_lang_en">English</string>
+    <string name="about_guarantee_manual">يدوي بالكامل</string>
+    <string name="about_guarantee_no_ads">بدون إعلانات</string>
+    <string name="about_guarantee_privacy">بدون تتبع</string>
+</resources>

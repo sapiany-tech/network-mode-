@@ -1,0 +1,6 @@
+{
+  "name": "Network Mode",
+  "description": "Manual 4G/LTE network mode shortcut, visual activation guide for YOU & SabaFon, live system information viewer, and contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
